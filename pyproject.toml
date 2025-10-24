@@ -1,0 +1,14 @@
+[project]
+name = 'cut3r'
+version = "0.0.1"
+dependencies = [
+    "torch",
+    "jaxtyping",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+packages = ["src/cut3r"]
